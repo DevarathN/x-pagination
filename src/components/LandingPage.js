@@ -62,7 +62,6 @@ const LandingPage = () => {
         <button
           className="btn btn-success"
           type="button"
-          disabled={count === 1}
           onClick={() => {
             getPrev();
           }}
@@ -75,7 +74,6 @@ const LandingPage = () => {
         <button
           className="btn btn-success"
           type="button"
-          disabled={count === 5}
           onClick={() => {
             getNext();
           }}
